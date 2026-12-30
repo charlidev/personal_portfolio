@@ -300,6 +300,13 @@ export const academyCourses: PortfolioCourse[] = [
     issuedAt: '28 de septiembre de 2026',
     image: '/images/courses/sap-bdc-introduction.png',
   },
+  {
+    name: 'Introducing Joule Studio',
+    platform: 'SAP Learning',
+    type: 'Course Completion - Beginner Level',
+    issuedAt: '11 de diciembre de 2026',
+    image: '/images/courses/sap-joule-studio.png',
+  },
 ];
 
 export const contactMethods: ContactMethod[] = [

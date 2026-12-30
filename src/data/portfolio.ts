@@ -191,6 +191,16 @@ export const educationEntries: EducationEntry[] = [
 export const certifications: PortfolioCertification[] = [
   {
     issuer: 'Databricks Academy',
+    name: 'Academy Accreditation - Generative AI Fundamentals',
+    holder: 'Carlos Daniel Martinez Lopez',
+    issuedAt: '3 de diciembre de 2026',
+    issuedAtISO: '2026-12-03',
+    expiration: 'No expira',
+    topics: ['Generative artificial intelligence (AI)'],
+    image: '/images/certifications/databricks-generative-ai-fundamentals.png',
+  },
+  {
+    issuer: 'Databricks Academy',
     name: 'Academy Accreditation - Databricks Fundamentals',
     holder: 'Carlos Daniel Martinez Lopez',
     issuedAt: '3 de abril de 2026',

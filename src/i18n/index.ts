@@ -11,6 +11,7 @@ import {
 export type Locale = 'es' | 'en';
 
 const englishDates: Record<string, string> = {
+  '3 de diciembre de 2026': 'December 3, 2026',
   '3 de abril de 2026': 'April 3, 2026',
   '14 de enero de 2025': 'January 14, 2025',
   '14 de enero de 2028': 'January 14, 2028',
